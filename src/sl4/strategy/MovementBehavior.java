@@ -1,7 +1,8 @@
-package session4.strategy;
+package sl4.strategy;
 
 public interface MovementBehavior {
-    int numSteps();
-    String say();
-    // other methods
+  int numSteps();
+
+  String say();
+  // other methods
 }

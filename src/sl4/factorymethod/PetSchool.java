@@ -1,36 +1,37 @@
-package session4.factorymethod;
+package sl4.factorymethod;
 
 import java.util.ArrayList;
 import java.util.List;
 
-abstract public class PetSchool {
+public abstract class PetSchool {
 
-    List<Pet> pets;
+  List<Pet> pets;
 
-    static final int N = 50;
+  static final int N = 50;
 
-    public PetSchool(/* String petType */){
-        pets = new ArrayList<>();
-        for (int i = 0; i < N; i++){
-            pets.add(createStudent());
-        }
+  public PetSchool(/* String petType */) {
+    pets = new ArrayList<>();
+    for (int i = 0; i < N; i++) {
+      pets.add(createStudent());
     }
+  }
 
-    abstract protected Pet createStudent();
+  protected abstract Pet createStudent();
 
-
-    /* ANTIPATTERN 1
-    if (petType.equals("cat"))
-        pets.add(new Cat());
-    else if(petType.equals("dog"))
-        pets.add(new Dog());
-     ...
-     */
-    /* ANTIPATTERN 2
-    if (this instanceof DogSchool)
-        pets.add(new Dog());
-    else if (this instanceof CatSchool)
-        pets.add(new Cat());
-     */
+  /*
+   * ANTIPATTERN 1
+   * if (petType.equals("cat"))
+   * pets.add(new Cat());
+   * else if(petType.equals("dog"))
+   * pets.add(new Dog());
+   * ...
+   */
+  /*
+   * ANTIPATTERN 2
+   * if (this instanceof DogSchool)
+   * pets.add(new Dog());
+   * else if (this instanceof CatSchool)
+   * pets.add(new Cat());
+   */
 
 }

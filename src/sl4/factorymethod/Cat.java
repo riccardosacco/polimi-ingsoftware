@@ -1,4 +1,4 @@
-package session4.factorymethod;
+package sl4.factorymethod;
 
-public class Cat implements Pet{
+public class Cat implements Pet {
 }

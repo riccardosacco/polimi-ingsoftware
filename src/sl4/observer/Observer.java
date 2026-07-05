@@ -1,7 +1,7 @@
-package session4.observer;
+package sl4.observer;
 
 public interface Observer {
 
-    void update(float temp, float humidity, float pressure);
+  void update(float temp, float humidity, float pressure);
 
 }

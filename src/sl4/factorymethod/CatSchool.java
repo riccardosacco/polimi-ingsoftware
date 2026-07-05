@@ -1,8 +1,8 @@
-package session4.factorymethod;
+package sl4.factorymethod;
 
 public class CatSchool extends PetSchool {
-    @Override
-    protected Pet createStudent() {
-        return new Cat();
-    }
+  @Override
+  protected Pet createStudent() {
+    return new Cat();
+  }
 }

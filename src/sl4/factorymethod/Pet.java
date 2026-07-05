@@ -1,4 +1,4 @@
-package session4.factorymethod;
+package sl4.factorymethod;
 
 public interface Pet {
 }

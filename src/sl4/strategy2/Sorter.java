@@ -1,5 +1,5 @@
-package session4.strategy2;
+package sl4.strategy2;
 
 public interface Sorter<T> {
-    boolean lessThan(T o1, T o2);
+  boolean lessThan(T o1, T o2);
 }

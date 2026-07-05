@@ -1,10 +1,11 @@
-package session4.observer;
+package sl4.observer;
 
 public interface Observable {
 
-    void registerObserver(Observer o);
-    void unregisterObserver(Observer o);
-    void notifyObservers();
+  void registerObserver(Observer o);
 
+  void unregisterObserver(Observer o);
+
+  void notifyObservers();
 
 }
